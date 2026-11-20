@@ -1,0 +1,86 @@
+{
+  "name": "JORDAN EXAMPLE",
+  "author": "Jordan Example",
+  "contact": [
+    "(555) 555-0142",
+    {"text": "jordan@example.com", "url": "mailto:jordan@example.com"},
+    {"text": "linkedin.com/in/jordan-example", "url": "https://linkedin.com/in/jordan-example"}
+  ],
+  "layout": {
+    "font": "Calibri",
+    "font_size_pt": 10,
+    "name_align": "center",
+    "heading_style": "ruled",
+    "accent_color": "1F4E79"
+  },
+  "sections": [
+    {
+      "title": "EXPERIENCE",
+      "entries": [
+        {
+          "org": "Northwind Analytics",
+          "location": "Springfield (Hybrid)",
+          "roles": [
+            {
+              "title": "Operations Analyst",
+              "dates": "Mar 2024 – Present",
+              "bullets": [
+                "Built a weekly demand forecast in Excel and SQL covering 1,200 products across 6 warehouses, cutting stock-outs from 4% to 1.5% of orders in 9 months.",
+                "Ran the monthly planning meeting for 14 managers from purchasing, sales and the warehouses, and wrote the summary each team acts on.",
+                "Reviewed 38 supplier contracts and flagged 7 with unused minimum orders, saving $86K a year once renegotiated by purchasing.",
+                "Automated 5 manual reports with Power Query, freeing about 6 hours a week across the operations team.",
+                "Trained 9 new coordinators on the inventory system using a 2-week onboarding checklist I wrote."
+              ]
+            }
+          ]
+        },
+        {
+          "org": "Blue Harbor Logistics",
+          "location": "Springfield",
+          "roles": [
+            {
+              "title": "Logistics Coordinator",
+              "dates": "Jun 2021 – Feb 2024",
+              "bullets": [
+                "Scheduled about 120 outbound shipments a week for 40 retail customers, keeping on-time delivery above 96% for 2 years.",
+                "Resolved an average of 25 carrier and customer issues a week by phone and email, escalating fewer than 2 a month.",
+                "Moved 3 regional carriers to a shared booking portal, cutting booking time per shipment from 15 to 5 minutes.",
+                "Counted and reconciled 2 full-site inventories a year with a 6-person team, closing gaps under 0.5% of value.",
+                "Updated 11 standard operating procedures after a process review and walked each shift through the changes."
+              ]
+            }
+          ]
+        },
+        {
+          "org": "Maple Street Market",
+          "location": "Springfield",
+          "roles": [
+            {
+              "title": "Shift Supervisor",
+              "dates": "Sep 2018 – May 2021",
+              "bullets": [
+                "Supervised shifts of up to 8 staff in a store serving about 900 customers a day.",
+                "Cut weekly food waste by 30% by changing order quantities for 45 fresh products from sales data.",
+                "Handled cash-up and deposits of up to $18K a day with no unexplained variances in 3 years."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "EDUCATION & CERTIFICATIONS",
+      "entries": [
+        {"org": "Education", "bullets": ["Bachelor of Commerce, Supply Chain Management, Springfield University, 2021."]},
+        {"org": "Certifications", "bullets": ["Certified Supply Chain Professional (CSCP), in progress, exam booked for 2026."]}
+      ]
+    },
+    {
+      "title": "SKILLS",
+      "lines": [
+        {"label": "Tools", "text": "Excel (advanced), SQL, Power Query, Power BI, warehouse management systems."},
+        {"label": "Languages", "text": "English and Spanish (professional working level)."}
+      ]
+    }
+  ]
+}

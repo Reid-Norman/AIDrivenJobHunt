@@ -1,0 +1,10 @@
+# Exact strings that may appear in the repo even when a private denylist term matches inside them.
+# They are removed from the text before the denylist is checked. Keep this list short.
+# The maintainer's public GitHub handle, used only as the author and in install commands and links.
+Reid-Norman/ai-driven-job-hunt
+reid-norman.github.io/ai-driven-job-hunt
+github.com/Reid-Norman
+"name": "Reid-Norman"
+75867898+Reid-Norman@users.noreply.github.com
+Author: Reid-Norman
+Committer: Reid-Norman

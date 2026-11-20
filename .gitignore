@@ -1,0 +1,29 @@
+# Candidate data never belongs in this repository
+candidate.md
+Profile/
+Intake/
+Postings/
+Notes/
+Library/
+Drafts/
+Submitted/
+*.docx
+*.doc
+*.pdf
+*.xlsx
+*.csv
+*.png
+*.jpg
+!docs/assets/**
+!plugins/ai-driven-job-hunt/.claude-plugin/icon.png
+
+# Private denylist and local scan output
+denylist*.txt
+!scripts/privacy-allowlist.txt
+
+# Build output
+site/
+dist/
+*.plugin
+__pycache__/
+.DS_Store

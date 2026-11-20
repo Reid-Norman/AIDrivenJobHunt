@@ -1,0 +1,68 @@
+site_name: AI Driven Job Hunt
+site_description: A Claude plugin that builds a verified experience profile and writes honest, tailored resumes, one clear step at a time
+site_url: https://reid-norman.github.io/ai-driven-job-hunt/
+repo_url: https://github.com/Reid-Norman/ai-driven-job-hunt
+repo_name: Reid-Norman/ai-driven-job-hunt
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Overview: index.md
+  - Using it:
+      - Getting started: using/getting-started.md
+      - How it works: using/how-it-works.md
+      - Your daily routine: using/daily-routine.md
+      - Your data and privacy: using/your-data.md
+      - Questions and answers: using/faq.md
+  - Technical:
+      - Architecture: technical/architecture.md
+      - Skills reference: technical/skills.md
+      - Security and privacy review: technical/security-review.md
+      - Development and releases: technical/development.md
+      - How this was built: technical/how-it-was-built.md
+      - Decisions:
+          - decisions/index.md
+          - decisions/0001-plugin-with-marketplace.md
+          - decisions/0002-folder-as-system-of-record.md
+          - decisions/0003-one-candidate-per-workspace.md
+          - decisions/0004-next-step-contract.md
+          - decisions/0005-private-denylist-scan.md
+          - decisions/0006-style-learned-from-drafts.md
