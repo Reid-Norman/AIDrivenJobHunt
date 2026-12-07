@@ -6,7 +6,8 @@ A plain-language summary. The full threat model is in the [security and privacy 
 
 - **Your experience profile:** your jobs, dates, what you did, the numbers behind it, your skills and their levels, your target jobs and your salary floor.
 - **Your resumes and notes:** drafts, approved resumes, the postings you applied to, and notes on each.
-- **Your tracker:** a spreadsheet of jobs you're considering, applied to, and closed, plus answers you've given for application forms.
+- **Your tracker:** a spreadsheet of jobs you're considering, applied to, and closed, plus answers you've given for application forms, and a log of each job search (how many jobs found, and from which sites).
+- **Your process log:** one line per finished step: the date, which step, how many minutes, how many questions, whether you got stuck and where (from a fixed list), your 1 to 5 rating, and an optional short note that you write or approve word for word. It never holds names, employers, schools, places, numbers about your work, or anything from your resumes. A checker refuses any line that breaks those rules.
 
 ## What is never collected
 
@@ -26,6 +27,8 @@ If someone runs this for you, it's in **their** accounts, and their phone gets t
 **Nothing about you ever goes into this plugin's public code.** The plugin is instructions and blank templates only.
 
 ## Sharing
+
+Your process log stays in your folder. Say "export my log" to see every line and make a copy; you decide whether to send it, and you send it yourself.
 
 Question documents are shared only with your own email address, never with "anyone with the link". Nothing is published publicly.
 

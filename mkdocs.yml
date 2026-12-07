@@ -38,6 +38,9 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.highlight
   - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
@@ -57,6 +60,7 @@ nav:
       - Skills reference: technical/skills.md
       - Security and privacy review: technical/security-review.md
       - Development and releases: technical/development.md
+      - Changelog: changelog.md
       - How this was built: technical/how-it-was-built.md
       - Decisions:
           - decisions/index.md
@@ -66,3 +70,7 @@ nav:
           - decisions/0004-next-step-contract.md
           - decisions/0005-private-denylist-scan.md
           - decisions/0006-style-learned-from-drafts.md
+          - decisions/0007-claude-run-search-before-a-collector.md
+          - decisions/0008-structured-process-log.md
+          - decisions/0009-seed-field-packs.md
+          - decisions/0010-candidate-runs-it-in-their-own-account.md

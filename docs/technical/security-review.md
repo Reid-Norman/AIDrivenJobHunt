@@ -111,6 +111,11 @@ The plugin is a set of instructions (skills) and templates. It holds no data and
 **Risk:** the operator's Claude or Google account holds several people's data, so a compromise exposes all of them.
 **Operator actions:** two-factor authentication on both accounts, and full-disk encryption plus a screen lock on any computer the folder syncs to.
 
+### 13. Personal data in the process log
+**Risk:** the log meant to improve the plugin becomes a record of the candidate's personal details, and those details leave their account when they send it.
+**Built in:** fixed columns where every value but one is a number or comes from a fixed list; a 140-character note written or approved word for word by the candidate; `log_tool.py` refuses digits, email addresses, links, spreadsheet formulas and words from the candidate's profile headings, and refuses to export a file with any bad row; nothing is sent automatically ([ADR 0008](../decisions/0008-structured-process-log.md)).
+**Residual risk:** a name the profile doesn't contain can pass the checker; the candidate's approval of each note is the second control.
+
 ## Guard rules every skill follows
 
 The full text is in `plugins/ai-driven-job-hunt/shared/guard-rules.md`. In short:
@@ -123,9 +128,12 @@ The full text is in `plugins/ai-driven-job-hunt/shared/guard-rules.md`. In short
 6. Never delete, send, publish or change sharing during a scheduled task.
 7. Nothing goes on a resume that the profile doesn't support.
 8. Every message ends with the next step.
+9. Resume files carry the candidate as author, with editing metadata cleared.
+10. The process log holds no personal details, and only the candidate sends it.
 
 ## Review history
 
 | Date | Change |
 |---|---|
 | 2026-11-19 | First review, written with the first version of the plugin |
+| 2026-12-07 | v0.2.0: process log (threat 13), Claude-run search with a per-run cap, candidate-owned accounts by default (ADR 0010) |

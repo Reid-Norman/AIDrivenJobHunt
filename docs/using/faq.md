@@ -26,3 +26,12 @@ Start a new chat in your Project and type `/ai-driven-job-hunt:job-hunt`.
 
 **How do I stop?**
 Say "pause my job hunt" to stop scheduled tasks and keep everything, or "I got the job" to export and delete.
+
+**What's the process log, and do I have to send it?**
+A short record of how each step went (time, a 1 to 5 rating, where you got stuck), kept in your own folder with no personal details. You never have to send it. If you want to help improve the setup for the next person, say "export my log", check it, and send the file yourself.
+
+**Why does Claude search for jobs instead of a job-board feed?**
+Many employers, especially banks, insurers, consulting firms and governments, post only on their own career sites or government boards. Claude can search those; a fixed feed often can't. Every job it finds records where it was posted, so if most come from a few sites, a cheaper automated feed can be added later.
+
+**Can it write cover letters?**
+Yes, but it starts with resumes only. Say "I also want cover letters" (or screening-question answers) at any time to switch them on.

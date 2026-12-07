@@ -26,3 +26,15 @@ This plugin was built with [Claude Code](https://claude.com/claude-code), an AI 
 
 - **No personal data passes into git.** Two-layer privacy scan, a no-reply commit identity, and the owner's review of the file list before the first push.
 - **Honesty is a rule, not a hope.** The skills enforce what the original process learned the hard way: numbers marked checked or estimated, skill levels instead of yes or no, nothing unconfirmed on a resume.
+
+## Version 0.2.0: preparing for a first pilot
+
+Before the first real user, the owner reviewed the design in a written plan and decided:
+
+- **The pilot runs it in their own account**, in the desktop app, so the owner never holds their data ([ADR 0010](../decisions/0010-candidate-runs-it-in-their-own-account.md)).
+- **Setup learns from every old resume**, and from short live interviews, instead of one resume and long question documents.
+- **Nothing about the user is pre-filled.** Field, location and targets come from the setup interviews.
+- **Job search starts as Claude-run search** that records where postings come from, because some fields (security risk and compliance among them) post mostly where scripts can't reach. A scripted collector waits for the data ([ADR 0007](../decisions/0007-claude-run-search-before-a-collector.md)).
+- **A process log** to improve the setup for the next person, designed so it can't hold personal details, rather than trusting a model to leave them out ([ADR 0008](../decisions/0008-structured-process-log.md)).
+
+The agent turned those into the changes in the [changelog](../changelog.md), and added what makes them checkable: a validator and tests for the log, a skill linter that runs in CI, and a test suite for the existing scripts. The linter found two real inconsistencies on its first run (a skill that never logged its step and a stage name it didn't recognise), which were fixed before the release.

@@ -12,7 +12,10 @@ docs/                                      MkDocs Material site, published to Gi
 scripts/privacy_scan.py                    personal-data scan (generic patterns + private denylist)
 scripts/privacy-allowlist.txt              the few exact strings allowed past the denylist
 scripts/install-hooks.sh                   installs the pre-push privacy scan
-.github/workflows/validate.yml             privacy scan, gitleaks, JSON and skill checks
+scripts/lint_skills.py                     skill consistency checks (front matter, rules, logging, stages, references)
+tests/                                     pytest suite: log tool, privacy scan, skill linter, resume builder
+pyproject.toml                             dev dependencies, pytest and ruff settings
+.github/workflows/validate.yml             privacy scan, gitleaks, JSON, skill lint, ruff and pytest
 .github/workflows/docs.yml                 builds and publishes the docs
 ```
 
@@ -37,6 +40,17 @@ python3 plugins/ai-driven-job-hunt/shared/build_resume.py \
   plugins/ai-driven-job-hunt/shared/resume-spec-example.json /tmp/example.docx --pages 1 --fit
 ```
 
+## Checks and tests
+
+```bash
+python3 -m pip install ".[dev]"
+python3 scripts/lint_skills.py    # every skill: front matter, guard rules, next steps, logging, stages, shared refs
+ruff check .
+pytest                            # log tool refusals, privacy patterns, skill lint, resume metadata
+```
+
+CI runs the same commands, plus the privacy scan over the full history and Gitleaks.
+
 ## Privacy scan
 
 Two layers ([ADR 0005](../decisions/0005-private-denylist-scan.md)):
@@ -51,7 +65,7 @@ python3 scripts/privacy_scan.py --history --denylist ~/private/denylist.txt
 
 ## Release
 
-1. Bump `version` in `plugins/ai-driven-job-hunt/.claude-plugin/plugin.json`.
+1. Bump `version` in `plugins/ai-driven-job-hunt/.claude-plugin/plugin.json` and `pyproject.toml`, and move the "Unreleased" notes in `CHANGELOG.md` under the new version.
 2. Run the validators and the privacy scan with `--history`.
 3. Merge to `main` by pull request.
 4. Tag `vX.Y.Z` and create a GitHub release with notes and a `.plugin` file built from the plugin folder: `cd plugins/ai-driven-job-hunt && zip -r ../../ai-driven-job-hunt.plugin . -x "*.DS_Store"`.
