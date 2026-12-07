@@ -16,18 +16,18 @@ Work out which part of the round this is:
 - **Questions sent, no answers yet** → remind them where the doc is and stop with the "Waiting on" line.
 
 ## A. Build and send the round
-1. Pick 10–15 questions from the question bank using the round plan in section 9 of the profile. Fill in the role names and the resume's current wording so each question is concrete. Explain the four skill levels and the "checked / estimate" marking once at the top.
+1. Pick 10–15 questions from the question bank and the field pack's "Questions for the experience interview" (if any), using the round plan in section 9 of the profile. Fill in the role names and the resume's current wording so each question is concrete. Explain the four skill levels and the "checked / estimate" marking once at the top.
 2. **Google Doc:** create "<First> – Experience Questions, round <n>" in `Intake/`. Lay it out as numbered questions, each followed by an "Answer:" line, grouped by role with a heading per role. Add a short intro: what this is for, that estimates are fine if marked, that blank means "skip", and roughly how long it takes. Share it with the candidate's email only, as an editor, with restricted access, and confirm the permissions (guard rule 5).
-   **Live:** ask in batches of 3–4, using AskUserQuestion for skill levels and yes/no, plain text for the rest.
+   **Live (the default in the desktop app):** ask in batches of 3–5, using AskUserQuestion for skill levels and yes/no, plain text for the rest. Offer "skip for now" every time. At about 30 minutes, save everything so far, say how many questions are left, and end the session with the next-step block (a new chat picks up where this left off).
 3. Next-step block (Google Doc):
    - **Done:** round <n> questions are ready in "<doc name>" (link).
    - **Next:** answer the questions in the doc · **Where:** the Google Doc · **Time:** about <n> minutes, in as many sittings as you like.
-   - **Waiting on:** <First>. When the answers are in, type `/ai-driven-job-hunt:job-hunt` in a new chat in the "<Project>" Project.
+   - **Waiting on:** <First>. When the answers are in, type `/ai-driven-job-hunt:job-hunt` in a new session.
 
 ## B. Merge the answers
 1. Read every answer. For each:
    - Put the fact in the right role and section, worded as narrowly as the candidate wrote it.
-   - Mark numbers `(checked)` or `(est.)`. An estimate with no way to defend it ("not sure, maybe 50?") becomes an `[OPEN]` follow-up, not a fact.
+   - Mark numbers `(checked)` or `(est.)`. An estimate with no way to defend it ("not sure, maybe 50?") becomes an `[OPEN]` follow-up, not a fact. If they can defend a minimum but not an exact figure, record the minimum with a plus sign ("40+") and say that's how it will appear.
    - Record skill levels. "Exposure" items stay out of resume material. "Never" items go on the never-claim list.
    - Confirmed facts lose their `[UNVERIFIED]` marker. Facts the candidate says are wrong are corrected, with a line in section 0 if a delivered resume used them.
    - Anything on the guard rules' "never collected" list is left out, and you say so in one line.
@@ -38,6 +38,7 @@ Work out which part of the round this is:
    - **Ready:** Stage → `style-discovery`.
 
 ## Finish
+Log the step (`shared/process-log.md`, step `interview-round`).
 Summarize in a few lines: what's now in the profile, what's still open. Then the next-step block:
 - Not ready: **Next:** round <n+1>, about <k> questions on <topics> · **Where:** this chat · **Type:** `/ai-driven-job-hunt:job-hunt`.
-- Ready: **Done:** your profile is ready for a first resume. **Next:** I'll build 2–3 first drafts in different styles so you can pick what you like · **Where:** a new chat in the "<Project>" Project, so it starts fresh · **Time:** about 20 minutes. **Type:** `/ai-driven-job-hunt:job-hunt`.
+- Ready: **Done:** your profile is ready for a first resume. **Next:** I'll build 2–3 first drafts in different styles so you can pick what you like · **Where:** a new session, so it starts fresh · **Time:** about 20 minutes. **Type:** `/ai-driven-job-hunt:job-hunt`.

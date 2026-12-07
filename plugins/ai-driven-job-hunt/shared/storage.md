@@ -9,7 +9,7 @@ Every candidate has exactly one `candidate.md` (template: `candidate-template.md
 If none is found, the candidate hasn't been set up: run `candidate-setup`. If more than one is found, stop (guard rule 1).
 
 ## The candidate's folder (system of record)
-Everything except the anchor and the tracker lives in one folder, normally in Google Drive so it syncs to the operator's computer and scheduled tasks can read it.
+Everything except the anchor and the tracker lives in one folder. Put it in Google Drive: scheduled tasks run in the cloud, so they can only read the profile through the Google Drive connector. With Google Drive for desktop the same folder also appears on the candidate's computer, where the desktop app can work on it directly.
 
 ```
 <Candidate folder>/
@@ -18,7 +18,8 @@ Everything except the anchor and the tracker lives in one folder, normally in Go
     Style-Guide.md            the base rules plus this person's own
     Field-Pack.md             their field's terms, conventions and never-claim checklist
   Intake/
-    Resume-Original.<ext>     the resume they started with, unchanged
+    Old-Resumes/              every past resume they have, unchanged (any versions, any years)
+    Resume-Original.<ext>     the most recent of them, copied here by intake-kickoff
     Assessment.md             the resume assessment report
     Questions-Round-<n>       one Google Doc per question round
   Postings/                   one .md per posting, with its Source line
@@ -26,6 +27,8 @@ Everything except the anchor and the tracker lives in one folder, normally in Go
   Library/L<nn>_<Lane>/       approved resumes: <First>-<Last>_Resume.docx, .pdf, spec.json
   Drafts/<Company>_<Role>/    work in progress
   Submitted/                  exact copies of what was sent, dated
+  Logs/
+    process-log.csv           how each step went; no personal details (process-log.md)
 ```
 
 ## How to reach files, in order of preference

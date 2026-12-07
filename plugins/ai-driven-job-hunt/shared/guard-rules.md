@@ -33,3 +33,6 @@ Every message that finishes a step ends with the next-step block in `next-steps.
 
 ## 9. File metadata
 Resumes and letters are built with the candidate as the document author, and with "last modified by", comments and keywords cleared. Uploaded files are named `<First>-<Last>_Resume.pdf` (or `_CoverLetter`), never with a company name.
+
+## 10. The process log holds no personal details
+The process log takes only the values `process-log.md` allows. Never put a name, employer, school, place, number about their work, posting or resume text in it, even in the note. The candidate approves every note word for word, and only they send the log to anyone.

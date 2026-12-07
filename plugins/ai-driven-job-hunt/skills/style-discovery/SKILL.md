@@ -30,10 +30,11 @@ Ask the questions in `variants.md`. If the candidate isn't available to answer n
 2. Build the final version with their picks. List every abbreviation that isn't spelled out, for them to check.
 3. Ask: "Approve as is" / "Change something". One change round, then ask again.
 4. On approval: save `Library/L01_<Lane>/<First>-<Last>_Resume.docx`, its PDF (`soffice --headless --convert-to pdf`) and `spec.json`. Add a Library row (Status Active, Format, the full resume text) and one Bullets row per bullet (Status Approved).
-5. Stage → `ready`.
+5. Stage → `first-search`.
 
 ## 5. Finish
+Log the step (`shared/process-log.md`, step `style-discovery`).
 Next-step block:
 - **Done:** your first resume is approved and saved as "<First>-<Last>_Resume.pdf" (link). Your style choices are saved, so every future resume follows them.
-- If they chose scheduled tasks: **Next:** I'll set up your <chosen tasks> · **Where:** this chat · **Time:** about 5 minutes · **Type:** `/ai-driven-job-hunt:job-hunt`.
-- If not: **Next:** find a posting you want to apply to and paste its link or text · **Where:** a new chat in the "<Project>" Project · **Time:** about 30 minutes for the first one · **Type:** `/ai-driven-job-hunt:job-hunt`, then paste the posting.
+- If they chose job suggestions: **Next:** run your first job search together, so you can tune what it finds · **Where:** this chat · **Time:** about 20 minutes · **Type:** `/ai-driven-job-hunt:job-hunt`.
+- If not: **Next:** find a posting you want to apply to and paste its link or text · **Where:** a new session · **Time:** about 30 minutes for the first one · **Type:** `/ai-driven-job-hunt:job-hunt`, then paste the posting.

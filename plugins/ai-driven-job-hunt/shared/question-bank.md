@@ -11,6 +11,9 @@ Questions used by `intake-kickoff` and `experience-interview`. Don't send all of
 - **Give examples of a good answer** for open questions ("e.g. 'Trained 6 new hires over 2 years, using a checklist I wrote'").
 - **Say why it matters** in a few words when a question might feel intrusive (salary floor, gaps).
 - **Never ask** for anything on the guard rules' "never collected" list.
+- **Short sessions.** Live, ask 3 to 5 questions at a time and stop a session at about 30 minutes, saving everything so far. Say how many questions are left in the round.
+- **Always allow "skip for now" and "I don't know".** A skipped question goes to the profile's open items, never a guess.
+- **Don't ask what the resumes already answer.** Ask to confirm it instead, in one line.
 
 ## Kickoff (before the resume is assessed)
 Targets decide which gaps matter, so these come first.
@@ -23,9 +26,10 @@ Targets decide which gaps matter, so these come first.
 7. Any employers you'd especially love to work for? Any to avoid?
 8. When could you start?
 9. How many applications a week feels doable?
-10. Do you want daily job suggestions sent automatically, or will you bring postings yourself? (see the scope options in `intake-kickoff`)
-11. How would you like to answer the detailed questions: in a Google Doc in your own time, or live in a chat?
-12. Do you have any of these to share? Your latest resume (required), a LinkedIn or similar profile, old job descriptions or postings you were hired against, performance reviews or award letters, a list of projects. Each one saves questions later.
+10. Should Claude search for jobs for you, or will you bring postings yourself? (see the options in `intake-kickoff`)
+11. Which documents do you want help with: resumes only, or also cover letters or screening-question answers?
+12. How would you like to answer the detailed questions: live in a chat, in short sessions (recommended), or in a Google Doc in your own time?
+13. Do you have any of these to share? Every past resume you have, any year or version (at least one is required), a LinkedIn or similar profile, old job descriptions or postings you were hired against, performance reviews or award letters, a list of projects. Each one saves questions later.
 
 ## New role not on the resume
 For each role missing from the resume:
@@ -42,8 +46,9 @@ For each role missing from the resume:
 11. Did you train, supervise or mentor anyone? How many?
 12. Anything you're proud of there that a stranger wouldn't guess?
 
-## Existing roles (from the old resume)
-For each role, show what the resume says, then ask:
+## Existing roles (from the old resumes)
+For each role, show what the resumes say, then ask:
+0. Where two resumes disagree (dates, title, a number, a scope), show both versions and ask which is right. Never pick one yourself.
 1. Is this still accurate? Correct anything that's wrong, including dates and title.
 2. Did you do anything in this role that the resume leaves out? (duties added later, projects, responsibilities you grew into)
 3. For each bullet without a number: what number fits? How many, how often, how big, how much? And how do you know?

@@ -1,6 +1,6 @@
 # Scheduled task templates
 
-`pipeline-scheduler` fills these in and creates only the tasks the candidate chose. Scheduled runs start fresh sessions that may not have this plugin, so each prompt is self-contained: it repeats the rules it needs.
+`pipeline-scheduler` fills these in and creates only the tasks the candidate chose. Scheduled runs start fresh sessions in the cloud: they can't see the candidate's computer, only the connectors attached to the task. Installed plugins are available to them, but each prompt is still self-contained and repeats the rules it needs, so a run behaves the same even if the plugin changes or is missing.
 
 Placeholders: `{FIRST}` preferred first name · `{TRACKER_ID}` · `{PROFILE_FILE_ID}` · `{FIELD_PACK_FILE_ID}` · `{GOAL}` applications per weekday · `{PROJECT}` the Project name.
 
@@ -31,10 +31,11 @@ Rules for this run:
 Find new job postings for {FIRST} and add the good ones to the Inbox tab of tracker {TRACKER_ID}.
 1. Read the Criteria tab (search terms, locations, salary floor, lanes, exclusions), the Targets tab (Status "Active"), and the Seen, Inbox, Pipeline, Applied and Archive tabs to know what is already tracked (job key = lowercase "company|role").
 2. Read the profile file {PROFILE_FILE_ID} and the field pack {FIELD_PACK_FILE_ID}. They are the only description of {FIRST} to use.
-3. Search for postings with each search term and location, and check each Active target employer's careers page. Skip known job keys and postings older than 30 days.
+3. Search for postings with each search term and location, and check each Active target employer's careers page. Skip known job keys and postings older than 30 days. Stop after 8 postings pass screening or 25 searches and page fetches, whichever comes first.
 4. Screen out postings outside the lanes, in excluded categories, below the salary floor (when pay is listed), in other locations, or whose core duties are on the profile's never-claim list. Log every screened-out posting in Seen with the reason.
 5. For each posting that passes, read the full posting and rate fit honestly against the profile: Strong (core duties match), Good (most match, one or two gaps), Stretch (a major gap or much more experience asked).
-6. Append to Inbox (columns A–P, dates with a leading apostrophe): up to 8 postings, best fit first. Log each in Seen as "In Inbox".
+6. Append to Inbox (columns A–P, dates with a leading apostrophe): up to 8 postings, best fit first. Column O Source: "employer site" or "<kind> (<domain>)", e.g. "job board (indeed.com)". Log each in Seen as "In Inbox".
+7. Append one row to the Search log tab: date, "scheduled", searches made, pages fetched, postings found, postings kept, terms not reached, top three sources by postings kept.
 Notification: "<n> new jobs in your Inbox (<s> strong)." then the next step: mark 1–2 as "Add to Pipeline".
 ```
 

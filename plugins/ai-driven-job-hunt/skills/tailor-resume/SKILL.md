@@ -29,7 +29,7 @@ Ask only about gaps that would change a bullet: "Have you done <X>? Led / Hands-
 
 ## 4. Write
 Change the starting `spec.json`; never write from scratch. Order bullets by what the posting cares about most. Follow every base and personal style rule. Every bullet is a profile fact, in its own role, worded as narrowly as the profile has it.
-Screening questions or criteria letters: reuse approved Answers-tab entries; otherwise write each with Situation, Task, Action, Result, in the first person, using the question's exact keywords, covering every part of an "and" question.
+Screening questions or criteria letters (only when `candidate.md` Documents includes screening answers, or the posting can't be applied to without them and the candidate says yes): reuse approved Answers-tab entries; otherwise write each with Situation, Task, Action, Result, in the first person, using the question's exact keywords, covering every part of an "and" question.
 
 ## 5. Build and check
 ```
@@ -46,6 +46,7 @@ Save `Drafts/<Company>_<Role>/<First>-<Last>_Resume.docx` with its `spec.json` a
 - Wording corrections that apply beyond this posting become personal style rules with before/after.
 
 ## 8. Finish
+Log the step (`shared/process-log.md`, step `tailor`).
 If `review-queue` loaded this skill, hand back to its Review step now. Otherwise the next-step block:
 - **Done:** a draft for <Company>, <Role> is ready (link). Fit: <verdict>. Closes <date>.
 - **Next:** review the draft and tell me what to change, or approve it · **Where:** this chat · **Time:** about 10 minutes · **Type:** `/ai-driven-job-hunt:job-hunt` and pick the review.

@@ -17,7 +17,7 @@ Every other skill in this plugin is loaded with the Skill tool as `ai-driven-job
 
 ## 1. Find the candidate
 Follow `storage.md` to find `candidate.md`.
-- **None found:** this is a new candidate. Ask with AskUserQuestion: "Who is this job hunt for?" with "Me" / "Someone I'm helping". Then load `candidate-setup`.
+- **None found:** this is a new candidate. Ask with AskUserQuestion: "Who is this job hunt for?" with "Me" (recommended: you run it in your own account) / "Someone I'm helping". Then load `candidate-setup`.
 - **More than one:** stop (guard rule 1). Ask which person this session is for, and tell the operator to use that person's own Project.
 - **One found:** greet the candidate by their preferred first name and go to step 2.
 
@@ -34,10 +34,13 @@ Read the Stage line in `candidate.md` and load the matching skill. If the person
 | assessment | `resume-assessment` | the resume hasn't been uploaded yet: ask for it (next-step block) |
 | interview-round-<n> | `experience-interview` | |
 | style-discovery | `style-discovery` | |
-| ready | `review-queue` | first time at this stage: if they chose scheduled tasks and none exist yet, load `pipeline-scheduler` first |
+| first-search | `job-search` | they chose "none, I bring postings": skip to `ready` |
+| ready | `review-queue` | first time at this stage: if they chose scheduled search and none exists yet, load `pipeline-scheduler` first |
 | active | `review-queue` | |
 | paused | Ask: resume the search, or offboard | |
 | offboarded | Say the search is closed and nothing is stored; offer to start fresh with `candidate-setup` | |
+
+Requests any stage can take: "find me jobs" → `job-search` (from `ready` on); "export my log", "show my log" → `process-log`; "stop", "pause", "delete my data" → `candidate-offboard`; "help" or "something's wrong" → read the FAQ link in the Rules below, then say what to try.
 
 A pasted posting before the stage is `ready` or `active`: save it to `Postings/`, say that resumes can only be built once the profile is ready, and give the next step for the current stage.
 
@@ -47,4 +50,5 @@ When a loaded skill finishes, it ends with the next-step block. If it doesn't, w
 ## Rules
 - Never write a resume, ask intake questions or change the tracker in this skill directly: the skills it loads do that.
 - Plain language. The person may not be technical.
+- Troubleshooting for the person is at https://reid-norman.github.io/ai-driven-job-hunt/using/faq/. Point to it, don't paste it.
 - If the session can't reach the candidate's folder or tracker, use the next-step block's "To unblock" line and say exactly what to open or connect.
