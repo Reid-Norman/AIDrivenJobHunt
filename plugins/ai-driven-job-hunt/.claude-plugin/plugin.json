@@ -1,12 +1,20 @@
 {
   "name": "ai-driven-job-hunt",
-  "version": "0.1.0",
-  "description": "Builds a verified experience profile from an old resume and a few rounds of questions, then tailors honest, quantified resumes to each job posting and runs a daily application routine. Every step ends with what to do next.",
+  "version": "0.2.0",
+  "description": "Builds a verified experience profile from old resumes and short interviews, then tailors honest, quantified resumes to each job posting, finds postings with Claude-run search, and keeps a personal-detail-free process log. Every step ends with what to do next.",
   "author": {
     "name": "Reid-Norman",
     "url": "https://github.com/Reid-Norman"
   },
   "homepage": "https://reid-norman.github.io/ai-driven-job-hunt/",
   "repository": "https://github.com/Reid-Norman/ai-driven-job-hunt",
-  "keywords": ["resume", "job search", "career", "interview", "applications"]
+  "keywords": [
+    "resume",
+    "job search",
+    "career",
+    "interview",
+    "applications",
+    "experience profile"
+  ],
+  "license": "MIT"
 }

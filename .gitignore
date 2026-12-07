@@ -27,3 +27,7 @@ dist/
 *.plugin
 __pycache__/
 .DS_Store
+Logs/
+.pytest_cache/
+.ruff_cache/
+.venv/

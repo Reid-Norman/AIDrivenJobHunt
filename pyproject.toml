@@ -1,0 +1,20 @@
+[project]
+name = "ai-driven-job-hunt"
+version = "0.2.0"
+description = "Tooling and tests for the AI Driven Job Hunt Claude plugin"
+license = "MIT"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "python-docx>=1.1", "ruff>=0.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]

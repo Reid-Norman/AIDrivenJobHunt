@@ -28,7 +28,7 @@ ROOT = subprocess.run(["git", "rev-parse", "--show-toplevel"], capture_output=Tr
 ALLOWLIST = os.path.join(ROOT, "scripts", "privacy-allowlist.txt")
 SKIP_SUFFIXES = (".png", ".jpg", ".jpeg", ".gif", ".ico", ".pdf", ".docx", ".zip", ".plugin")
 
-EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+EMAIL = re.compile(r"(?<![\w.%+-])[A-Za-z0-9][A-Za-z0-9._%+-]*@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 ALLOWED_EMAIL_DOMAINS = ("example.com", "example.org", "example.net", "users.noreply.github.com", "anthropic.com")
 PATTERNS = {
     "phone number": re.compile(r"(?<![\w.])(?:\+?1[ .-]?)?\(?(\d{3})\)?[ .-]\d{3}[ .-]\d{4}(?!\d)"),
@@ -45,7 +45,7 @@ PATTERNS = {
 
 def load_lines(path):
     with open(os.path.expanduser(path), encoding="utf-8") as f:
-        return [l.strip() for l in f if l.strip() and not l.lstrip().startswith("#")]
+        return [line.strip() for line in f if line.strip() and not line.lstrip().startswith("#")]
 
 
 def tracked_files():
@@ -107,8 +107,8 @@ def main():
         findings += scan_text(f"{path} (file name)", path, denylist, allow)
 
     if args.history:
-        log = subprocess.run(["git", "log", "--all", "-p", "--format=COMMIT %H%nAuthor: %an <%ae>%nCommitter: %cn <%ce>%n%B"],
-                             cwd=ROOT, capture_output=True, text=True).stdout
+        fmt = "--format=COMMIT %H%nAuthor: %an <%ae>%nCommitter: %cn <%ce>%n%B"
+        log = subprocess.run(["git", "log", "--all", "-p", fmt], cwd=ROOT, capture_output=True, text=True).stdout
         findings += scan_text("git history", log, denylist, allow)
 
     if not denylist:

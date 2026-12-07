@@ -108,7 +108,8 @@ class Builder:
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER if self.lay["name_align"] == "center" else WD_ALIGN_PARAGRAPH.LEFT
 
     def hyperlink(self, p, text, url, size):
-        r_id = p.part.relate_to(url, "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink", is_external=True)
+        rel_type = "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+        r_id = p.part.relate_to(url, rel_type, is_external=True)
         link = OxmlElement("w:hyperlink")
         link.set(qn("r:id"), r_id)
         r = OxmlElement("w:r")
@@ -122,7 +123,8 @@ class Builder:
         ppr = p._p.get_or_add_pPr()
         bdr = OxmlElement("w:pBdr")
         bottom = OxmlElement("w:bottom")
-        for k, v in (("w:val", "single"), ("w:sz", "6"), ("w:space", "1"), ("w:color", self.lay["accent_color"] if self.lay["heading_style"] == "accent" else "000000")):
+        color = self.lay["accent_color"] if self.lay["heading_style"] == "accent" else "000000"
+        for k, v in (("w:val", "single"), ("w:sz", "6"), ("w:space", "1"), ("w:color", color)):
             bottom.set(qn(k), v)
         bdr.append(bottom)
         ppr.append(bdr)
@@ -300,7 +302,8 @@ def report(fills, pages, lo, hi, settings=None):
     code = verdict(fills, pages, lo, hi)
     shown = " ".join(f"p{i + 1}={f:.0%}" for i, f in enumerate(fills))
     msg = {0: "PASS", 2: "TOO LONG: cut content", 3: "UNDER-FILLED: add content"}[code]
-    print(f"target_pages={pages} rendered_pages={len(fills)} {shown} -> {msg}" + (f" settings={settings}" if settings else ""))
+    extra = f" settings={settings}" if settings else ""
+    print(f"target_pages={pages} rendered_pages={len(fills)} {shown} -> {msg}{extra}")
     return code
 
 
@@ -315,7 +318,8 @@ def fit(spec, out_path, pages, lo, hi):
     base_size = float(layout_of(spec)["font_size_pt"])
     Builder(with_layout(spec, line_spacing=1.15)).build(out_path)
     loose = measure(out_path, spec)
-    sizes = [base_size, base_size + 0.5] if (len(loose) < pages or loose[-1] < lo) else [base_size, max(9.5, base_size - 0.5)]
+    underfilled = len(loose) < pages or loose[-1] < lo
+    sizes = [base_size, base_size + 0.5] if underfilled else [base_size, max(9.5, base_size - 0.5)]
     last = None
     for size in sizes:
         a, b = 0.97, 1.15
