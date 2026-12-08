@@ -8,7 +8,7 @@ The plugin is improved by learning how real people get through it: which steps t
 
 ## Decision
 
-- A CSV log in the candidate's own folder, `Logs/process-log.csv`, with fixed columns ([`process-log.md`](https://github.com/Reid-Norman/ai-driven-job-hunt/blob/main/plugins/ai-driven-job-hunt/shared/process-log.md)).
+- A CSV log in the candidate's own folder, `Logs/process-log.csv`, with fixed columns ([`process-log.md`](https://github.com/Reid-Norman/AIDrivenJobHunt/blob/main/plugins/ai-driven-job-hunt/shared/process-log.md)).
 - Every column except one takes a whole number or a value from a fixed list. The one free-text column, a friction note of up to 140 characters, is written or approved word for word by the candidate.
 - `log_tool.py` validates every row before it is written: values outside the lists, digits, email addresses, links, spreadsheet formulas and words from the candidate's own profile headings are refused. A refused note is dropped; the row is kept.
 - Nothing is sent automatically. The `process-log` skill shows every row, checks the file again, and writes an export only after the candidate approves; they send it themselves.

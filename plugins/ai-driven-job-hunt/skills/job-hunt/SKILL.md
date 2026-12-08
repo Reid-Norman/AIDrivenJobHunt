@@ -1,6 +1,6 @@
 ---
 name: job-hunt
-description: The main entry point of AI Driven Job Hunt. Works out where a candidate is (setup, intake questions, first drafts, or daily applications) and runs the next step, always ending with what to do next. Use when someone types /ai-driven-job-hunt:job-hunt, says "what's next", "continue my job hunt", "start my job search setup", "set up a job hunt for <name>", or brings back answers, a posting or a finished application and isn't sure which step comes next.
+description: The main entry point of AI-Driven Job Hunt. Works out where a candidate is (setup, intake questions, first drafts, or daily applications) and runs the next step, always ending with what to do next. Use when someone types /ai-driven-job-hunt:job-hunt, says "what's next", "continue my job hunt", "start my job search setup", "set up a job hunt for <name>", or brings back answers, a posting or a finished application and isn't sure which step comes next.
 ---
 
 # Job hunt: the main entry point
@@ -50,5 +50,5 @@ When a loaded skill finishes, it ends with the next-step block. If it doesn't, w
 ## Rules
 - Never write a resume, ask intake questions or change the tracker in this skill directly: the skills it loads do that.
 - Plain language. The person may not be technical.
-- Troubleshooting for the person is at https://reid-norman.github.io/ai-driven-job-hunt/using/faq/. Point to it, don't paste it.
+- Troubleshooting for the person is at https://reid-norman.github.io/AIDrivenJobHunt/using/faq/. Point to it, don't paste it.
 - If the session can't reach the candidate's folder or tracker, use the next-step block's "To unblock" line and say exactly what to open or connect.

@@ -1,6 +1,6 @@
 # Security and privacy review
 
-This page is the threat model for AI Driven Job Hunt: what personal data it handles, where that data goes, what can go wrong, and what the plugin does about each risk. Risks the plugin can't fix on its own are listed as **operator actions**: things the person running it has to set up.
+This page is the threat model for AI-Driven Job Hunt: what personal data it handles, where that data goes, what can go wrong, and what the plugin does about each risk. Risks the plugin can't fix on its own are listed as **operator actions**: things the person running it has to set up.
 
 The plain-language version is [Your data](../using/your-data.md).
 

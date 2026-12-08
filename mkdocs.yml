@@ -1,8 +1,8 @@
-site_name: AI Driven Job Hunt
+site_name: AI-Driven Job Hunt
 site_description: A Claude plugin that builds a verified experience profile and writes honest, tailored resumes, one clear step at a time
-site_url: https://reid-norman.github.io/ai-driven-job-hunt/
-repo_url: https://github.com/Reid-Norman/ai-driven-job-hunt
-repo_name: Reid-Norman/ai-driven-job-hunt
+site_url: https://reid-norman.github.io/AIDrivenJobHunt/
+repo_url: https://github.com/Reid-Norman/AIDrivenJobHunt
+repo_name: Reid-Norman/AIDrivenJobHunt
 edit_uri: edit/main/docs/
 
 theme:

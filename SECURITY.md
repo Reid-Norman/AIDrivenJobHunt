@@ -1,6 +1,6 @@
 # Security
 
-The threat model, the plugin's built-in safeguards and the actions it expects from operators and installers are in the [security and privacy review](https://reid-norman.github.io/ai-driven-job-hunt/technical/security-review/).
+The threat model, the plugin's built-in safeguards and the actions it expects from operators and installers are in the [security and privacy review](https://reid-norman.github.io/AIDrivenJobHunt/technical/security-review/).
 
 ## Reporting a problem
 

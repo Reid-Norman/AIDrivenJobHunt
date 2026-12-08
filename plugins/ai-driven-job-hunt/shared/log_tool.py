@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Append to, check and export the AI Driven Job Hunt process log.
+"""Append to, check and export the AI-Driven Job Hunt process log.
 
 The process log (see process-log.md) is a CSV with fixed columns. Every value
 except the friction note comes from a fixed list or is a whole number, so the

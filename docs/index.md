@@ -1,4 +1,4 @@
-# AI Driven Job Hunt
+# AI-Driven Job Hunt
 
 A Claude plugin for job seekers, and for anyone helping one. It turns old resumes into a verified profile of the person's experience, then writes honest, quantified resumes tailored to each job posting, and runs a daily routine for applying. Every step ends by telling you exactly what to do next.
 

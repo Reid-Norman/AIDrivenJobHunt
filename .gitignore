@@ -31,3 +31,5 @@ Logs/
 .pytest_cache/
 .ruff_cache/
 .venv/
+*.egg-info/
+build/

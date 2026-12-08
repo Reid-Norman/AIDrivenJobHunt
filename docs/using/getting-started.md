@@ -14,17 +14,17 @@ About 20 minutes the first time, then the plugin guides you. You need:
 **In the Claude desktop app**
 
 1. Open **Customize** in the sidebar, then **Plugins**.
-2. Choose to add a marketplace and enter `Reid-Norman/ai-driven-job-hunt`.
+2. Choose to add a marketplace and enter `Reid-Norman/AIDrivenJobHunt`.
 3. Find **ai-driven-job-hunt** in the list and install it.
 
 The plugin updates from this repository; use **Update** on the marketplace to get the latest version. Claude's own guide to plugins: [Use plugins in Cowork](https://claude.com/docs/cowork/guide/plugins).
 
-**Or from a file:** download the `.plugin` file from the latest [release](https://github.com/Reid-Norman/ai-driven-job-hunt/releases), then use the upload option on the Plugins page.
+**Or from a file:** download the `.plugin` file from the latest [release](https://github.com/Reid-Norman/AIDrivenJobHunt/releases), then use the upload option on the Plugins page.
 
 **In Claude Code**
 
 ```
-/plugin marketplace add Reid-Norman/ai-driven-job-hunt
+/plugin marketplace add Reid-Norman/AIDrivenJobHunt
 /plugin install ai-driven-job-hunt@ai-driven-job-hunt
 ```
 

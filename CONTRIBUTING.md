@@ -1,12 +1,12 @@
 # Contributing
 
-Thanks for helping improve AI Driven Job Hunt. Issues and pull requests are welcome.
+Thanks for helping improve AI-Driven Job Hunt. Issues and pull requests are welcome.
 
 ## Ground rules
 
-- **No personal data, ever.** Examples use the invented candidate Jordan Example (example.com addresses, 555 phone numbers). CI runs a privacy scan over every file and the full history; maintainers also run it with a private denylist before every push ([ADR 0005](https://github.com/Reid-Norman/ai-driven-job-hunt/blob/main/docs/decisions/0005-private-denylist-scan.md)).
+- **No personal data, ever.** Examples use the invented candidate Jordan Example (example.com addresses, 555 phone numbers). CI runs a privacy scan over every file and the full history; maintainers also run it with a private denylist before every push ([ADR 0005](https://github.com/Reid-Norman/AIDrivenJobHunt/blob/main/docs/decisions/0005-private-denylist-scan.md)).
 - **Honest resumes are the product.** Changes that make it easier to claim something the candidate hasn't confirmed won't be merged.
-- **Every finished step ends with a next step** ([ADR 0004](https://github.com/Reid-Norman/ai-driven-job-hunt/blob/main/docs/decisions/0004-next-step-contract.md)) and logs one row to the process log ([ADR 0008](https://github.com/Reid-Norman/ai-driven-job-hunt/blob/main/docs/decisions/0008-structured-process-log.md)).
+- **Every finished step ends with a next step** ([ADR 0004](https://github.com/Reid-Norman/AIDrivenJobHunt/blob/main/docs/decisions/0004-next-step-contract.md)) and logs one row to the process log ([ADR 0008](https://github.com/Reid-Norman/AIDrivenJobHunt/blob/main/docs/decisions/0008-structured-process-log.md)).
 
 ## Setup
 

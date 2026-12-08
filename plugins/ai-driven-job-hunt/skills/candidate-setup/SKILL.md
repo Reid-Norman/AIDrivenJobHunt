@@ -1,6 +1,6 @@
 ---
 name: candidate-setup
-description: Sets up a new candidate for AI Driven Job Hunt - records consent, creates their folder, tracker, process log and candidate.md, and starts their empty profile and style guide. Called by the job-hunt skill when no candidate.md exists; also use when someone says "set up a new candidate", "add a person to the job hunt", or "start fresh for <name>".
+description: Sets up a new candidate for AI-Driven Job Hunt - records consent, creates their folder, tracker, process log and candidate.md, and starts their empty profile and style guide. Called by the job-hunt skill when no candidate.md exists; also use when someone says "set up a new candidate", "add a person to the job hunt", or "start fresh for <name>".
 ---
 
 # Candidate setup

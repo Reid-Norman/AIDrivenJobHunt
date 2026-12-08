@@ -1,6 +1,6 @@
 # Architecture
 
-AI Driven Job Hunt is a Claude plugin: a folder of skills (Markdown instructions with YAML front matter), shared reference files and one Python build script. It has no server, no database and no credentials. It runs entirely through the tools of the Claude account it's installed in.
+AI-Driven Job Hunt is a Claude plugin: a folder of skills (Markdown instructions with YAML front matter), shared reference files and one Python build script. It has no server, no database and no credentials. It runs entirely through the tools of the Claude account it's installed in.
 
 ## Components
 
