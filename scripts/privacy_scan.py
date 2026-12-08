@@ -30,6 +30,8 @@ SKIP_SUFFIXES = (".png", ".jpg", ".jpeg", ".gif", ".ico", ".pdf", ".docx", ".zip
 
 EMAIL = re.compile(r"(?<![\w.%+-])[A-Za-z0-9][A-Za-z0-9._%+-]*@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 ALLOWED_EMAIL_DOMAINS = ("example.com", "example.org", "example.net", "users.noreply.github.com", "anthropic.com")
+# GitHub's own service addresses, used by Dependabot and web merges in commit metadata.
+ALLOWED_EMAILS = {"noreply@github.com", "support@github.com"}
 PATTERNS = {
     "phone number": re.compile(r"(?<![\w.])(?:\+?1[ .-]?)?\(?(\d{3})\)?[ .-]\d{3}[ .-]\d{4}(?!\d)"),
     "LinkedIn profile": re.compile(r"linkedin\.com/in/(?!example|your-name|jordan-example)[\w-]+", re.I),
@@ -64,7 +66,8 @@ def scan_text(label, text, denylist, allow):
         if term.lower() in low:
             findings.append((label, "private denylist term", "[hidden: matches a denylist entry]"))
     for m in EMAIL.finditer(cleaned):
-        if not m.group(0).lower().endswith(ALLOWED_EMAIL_DOMAINS):
+        addr = m.group(0).lower()
+        if addr not in ALLOWED_EMAILS and not addr.endswith(ALLOWED_EMAIL_DOMAINS):
             findings.append((label, "email address", m.group(0)))
     for name, rx in PATTERNS.items():
         for m in rx.finditer(cleaned):
