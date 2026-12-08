@@ -8,6 +8,7 @@ All notable changes to this plugin. The format follows [Keep a Changelog](https:
 - Dependabot keeps the workflows' GitHub Actions and the Python dev tools up to date, with monthly grouped pull requests.
 
 ### Fixed
+- Privacy scan allows GitHub's own service addresses (noreply and support at github.com), which Dependabot commits carry.
 - Privacy scan no longer reports git commit hashes that start with "1" as Google Drive IDs.
 
 ## [0.2.1] - 2026-12-08
