@@ -22,7 +22,7 @@ Prepared for the first pilot user: someone running it for themselves in the Clau
 - **Reads every old resume**, not just the latest. Facts are merged across versions, and conflicts between versions become questions, never guesses.
 - **Shorter interview sessions:** live by default in the desktop app, 3 to 5 questions at a time, about 30 minutes a session, "skip for now" on every question. Numbers that can only be defended as a minimum are recorded as "40+".
 - Scheduled discovery is capped per run and writes the Search log; templates note that scheduled runs happen in the cloud.
-- CI split into a privacy job and a plugin job; Gitleaks action referenced by its canonical name.
+- CI split into a privacy job and a plugin job. Gitleaks runs as the pinned, checksum-verified CLI over the full history. The docs site publishes only once the repository is public.
 
 ## [0.1.0] - 2026-11-19
 
