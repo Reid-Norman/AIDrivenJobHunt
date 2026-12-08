@@ -4,6 +4,9 @@ All notable changes to this plugin. The format follows [Keep a Changelog](https:
 
 ## [Unreleased]
 
+### Added
+- Dependabot keeps the workflows' GitHub Actions and the Python dev tools up to date, with monthly grouped pull requests.
+
 ### Fixed
 - Privacy scan no longer reports git commit hashes that start with "1" as Google Drive IDs.
 

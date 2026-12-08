@@ -1,0 +1,18 @@
+# Keeps the workflows' GitHub Actions and the Python dev tools up to date.
+# Updates arrive as pull requests, so Validate checks each one before it lands.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      dev-tools:
+        patterns: ["*"]
