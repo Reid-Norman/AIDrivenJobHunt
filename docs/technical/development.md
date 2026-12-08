@@ -68,7 +68,7 @@ python3 scripts/privacy_scan.py --history --denylist ~/private/denylist.txt
 1. Bump `version` in `plugins/ai-driven-job-hunt/.claude-plugin/plugin.json` and `pyproject.toml`, and move the "Unreleased" notes in `CHANGELOG.md` under the new version.
 2. Run the validators and the privacy scan with `--history`.
 3. Merge to `main` by pull request.
-4. Tag `vX.Y.Z` and create a GitHub release with notes and a `.plugin` file built from the plugin folder: `cd plugins/ai-driven-job-hunt && zip -r ../../ai-driven-job-hunt.plugin . -x "*.DS_Store"`.
+4. Tag `vX.Y.Z` and create a GitHub release with notes and a `.plugin` file built from the plugin folder: `cd plugins/ai-driven-job-hunt && zip -r ../../AIDrivenJobHunt-X.Y.Z.plugin . -x "*.DS_Store"`.
 
 ## Repository settings (maintainer)
 
