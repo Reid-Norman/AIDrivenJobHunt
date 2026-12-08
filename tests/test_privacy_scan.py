@@ -44,3 +44,9 @@ def test_decorators_in_diffs_are_not_emails():
 
 def test_git_commit_hashes_are_not_drive_ids():
     assert kinds("COMMIT 1268aeafb30f1a4eacb72ebd48b73b46469caee4") == set()
+
+
+def test_github_service_addresses_are_allowed():
+    assert kinds("Signed-off-by: dependabot[bot] <support" + AT + "github.com>") == set()
+    assert kinds("GitHub <noreply" + AT + "github.com>") == set()
+    assert "email address" in kinds("someone" + AT + "github.com")
