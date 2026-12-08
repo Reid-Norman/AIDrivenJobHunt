@@ -4,6 +4,9 @@ All notable changes to this plugin. The format follows [Keep a Changelog](https:
 
 ## [Unreleased]
 
+### Changed
+- Plugin shows as "AI-Driven Job Hunt" in the app (`displayName`); its id and commands stay `ai-driven-job-hunt`.
+
 ## [0.2.0] - 2026-12-07
 
 Prepared for the first pilot user: someone running it for themselves in the Claude desktop app, in a field other than the author's.

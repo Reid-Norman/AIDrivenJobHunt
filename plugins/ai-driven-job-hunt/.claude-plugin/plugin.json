@@ -1,5 +1,6 @@
 {
   "name": "ai-driven-job-hunt",
+  "displayName": "AI-Driven Job Hunt",
   "version": "0.2.0",
   "description": "Builds a verified experience profile from old resumes and short interviews, then tailors honest, quantified resumes to each job posting, finds postings with Claude-run search, and keeps a personal-detail-free process log. Every step ends with what to do next.",
   "author": {

@@ -8,6 +8,7 @@
   "plugins": [
     {
       "name": "ai-driven-job-hunt",
+      "displayName": "AI-Driven Job Hunt",
       "source": "./plugins/ai-driven-job-hunt",
       "description": "Experience profile intake, tailored resumes and a daily application routine. Every step ends with what to do next."
     }
