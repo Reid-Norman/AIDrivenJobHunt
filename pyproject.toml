@@ -1,6 +1,6 @@
 [project]
 name = "ai-driven-job-hunt"
-version = "0.2.0"
+version = "0.2.1"
 description = "Tooling and tests for the AI-Driven Job Hunt Claude plugin"
 license = "MIT"
 requires-python = ">=3.10"

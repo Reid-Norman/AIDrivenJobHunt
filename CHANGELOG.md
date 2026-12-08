@@ -4,6 +4,8 @@ All notable changes to this plugin. The format follows [Keep a Changelog](https:
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-08
+
 ### Changed
 - Plugin shows as "AI-Driven Job Hunt" in the app (`displayName`); its id and commands stay `ai-driven-job-hunt`.
 
@@ -31,5 +33,6 @@ Prepared for the first pilot user: someone running it for themselves in the Clau
 
 First version: 11 skills (entry router, setup, kickoff, field pack, resume assessment, experience interview, style discovery, tailoring, review queue, scheduler, offboarding), shared guard rules and next-step contract, resume build script with three layouts, MkDocs documentation with a security review and six decision records, and a two-layer privacy scan.
 
+[0.2.1]: https://github.com/Reid-Norman/AIDrivenJobHunt/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/Reid-Norman/AIDrivenJobHunt/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/Reid-Norman/AIDrivenJobHunt/releases/tag/v0.1.0
