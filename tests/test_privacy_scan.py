@@ -40,3 +40,7 @@ def test_denylist_terms_are_found_case_insensitively():
 
 def test_decorators_in_diffs_are_not_emails():
     assert kinds("+" + AT + "pytest.mark.parametrize") == set()
+
+
+def test_git_commit_hashes_are_not_drive_ids():
+    assert kinds("COMMIT 1268aeafb30f1a4eacb72ebd48b73b46469caee4") == set()

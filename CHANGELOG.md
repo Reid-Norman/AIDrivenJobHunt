@@ -4,6 +4,9 @@ All notable changes to this plugin. The format follows [Keep a Changelog](https:
 
 ## [Unreleased]
 
+### Fixed
+- Privacy scan no longer reports git commit hashes that start with "1" as Google Drive IDs.
+
 ## [0.2.1] - 2026-12-08
 
 ### Changed

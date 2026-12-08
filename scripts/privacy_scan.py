@@ -68,6 +68,8 @@ def scan_text(label, text, denylist, allow):
             findings.append((label, "email address", m.group(0)))
     for name, rx in PATTERNS.items():
         for m in rx.finditer(cleaned):
+            if name == "Google file or folder ID" and re.fullmatch(r"[0-9a-f]{40}", m.group(0)):
+                continue  # a git commit hash, not a Drive ID (Drive IDs mix upper and lower case)
             if name == "phone number":
                 digits = re.sub(r"\D", "", m.group(0))[-10:]
                 if "555" in (digits[:3], digits[3:6]):  # fictional numbers
